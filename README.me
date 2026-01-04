@@ -1,0 +1,35 @@
+# 📉 Customer Churn Prediction - Telecom Industry
+*End-to-end Machine Learning project to predict customer attrition.*
+
+## 📌 Business Problem
+In the telecom industry, customer retention is a top priority. This project aims to predict which customers are likely to cancel their service (Churn) using historical data. 
+
+**Objective:** Build a model with high **Recall** to ensure the retention team can identify as many at-risk customers as possible.
+
+## 🛠️ Tech Stack & Tools
+* **Language:** Python 3.x
+* **Libraries:** Pandas, Scikit-Learn, Joblib
+* **Environment:** Virtual Environment (venv)
+* **Architecture:** Scikit-Learn Pipelines
+
+## ⚙️ Data Pipeline Implementation
+To ensure a professional and production-ready workflow, I implemented a **Scikit-Learn Pipeline** including:
+1. **Data Cleaning:** Converting `TotalCharges` to numeric and handling missing values with `SimpleImputer`.
+2. **Feature Engineering:** One-Hot Encoding for categorical variables.
+3. **Scaling:** `StandardScaler` to normalize features for the Logistic Regression model.
+4. **Handling Imbalance:** Applied `class_weight='balanced'` to deal with the minority churn class.
+
+## 📊 Model Results (Baseline V1)
+Using a **Logistic Regression** model, the project achieved:
+* **Recall (Churn):** 0.82 (82%) - *Successfully identified 82% of potential churners.*
+* **Precision (Churn):** 0.51
+* **Accuracy:** 0.75
+
+## 🚀 Future Improvements (Next Steps)
+As part of my learning path, this project will be updated with:
+- [ ] Implementation of Tree-Based models (Random Forest).
+- [ ] Boosting techniques (XGBoost).
+- [ ] Hyperparameter tuning to improve Precision without losing Recall.
+
+---
+*Developed as part of my Data Science journey in Dublin, Ireland.*
